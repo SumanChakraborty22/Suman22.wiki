@@ -1,5 +1,5 @@
 # Summary
-I will talk about how to use the calculator application for various mathematical calculations.
+Through this documentation, the end-user will learn the usage of a calculator application for the addition of two different digits.
 
 ## A Brief Overview of Calculator Application
 The calculator Application performs various mathematical calculations between two or more numbers. The calculator app performs mathematical calculations like additions "+", between two or more numbers, subtractions "-", multiplications "x", and divisions"/". Through this application, you can calculate monthly wages and the sales report.
